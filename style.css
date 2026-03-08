@@ -1,0 +1,255 @@
+/* all page code */
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    width: 100dvw;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contener {
+    width:100%;
+    max-width: 600px;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: auto;
+    overflow-x: hidden;
+    border: 2px solid gold;
+    border-radius: 10px;
+    height: 100%;
+
+}
+
+.section,
+.input_count_btn,
+.input_count_box,
+.input_main_box,
+.answer,
+.devloper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    height: 33px;
+    border-radius: 8px;
+    background: #13081F;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: rgb(177, 104, 53);
+    margin: 3px;
+    box-shadow: 2px 2px 8px rgba(105, 72, 23, 0.5);
+    cursor: pointer;
+}
+
+.main_heading{
+    width: 100px;
+    color: #670807;
+    padding-top:10px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid gold;
+    text-align: center;
+    font-weight: 800;
+    font-family: sans-serif;
+}
+.page_btn{
+    width: 50%;
+    height: 40px;
+    margin-bottom: 10px;
+    transform: translateX(120%);
+    opacity: 60%;
+    animation-name: slide_left;
+    animation-duration: 0.4s;
+    animation-fill-mode: both;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+
+/* index page code */
+.section{
+    flex-direction: column;
+    margin-top: 25px;
+}
+.section_name{
+    margin-top: 20px;
+}
+.page_btn_1{
+    animation-delay: 0.07s;
+}
+.page_btn_2{
+    animation-delay: 0.14s;
+}
+.page_btn_3{
+    animation-delay: 0.21s;
+}
+.page_btn_4{
+    animation-delay: 0.3s;
+}
+.devloper {
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    color: wheat;
+    margin-top: 20px;
+    transform: translateY(300%);
+    opacity: 60%;
+    animation-name: slide_up;
+    animation-duration: 1.5s;
+    animation-fill-mode: both;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+
+/* child page code */
+.inputs_name_box{
+    width: 80%;
+    display: flex;
+}
+.input_main_box{
+    width: 80%;
+}
+.input_count_box{
+    margin-bottom: 10px;
+}
+.input_count_btn{
+    width: 20%;
+    margin: 0 10px 0 10px;
+}
+.input_box {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.input_box{
+    flex-direction: column;
+}
+
+.input {
+    width: 75%;
+    margin: 7px 3px;
+    outline: none;
+    height: 25px;
+    border-radius: 7px;
+    background: rgba(65, 54, 54, 0.45);
+    box-shadow: 1px 2px 10px rgb(106, 55, 1);
+    text-align: center;
+    color: rgb(177, 104, 53);
+}
+
+.heading {
+    width: 50%;
+    height: 30px;
+    text-align: center;
+    font-weight: 800;
+    font-family: sans-serif;
+    border-radius: 10px;
+    padding-top: 4px;
+    background: rgba(255, 0, 0, 0.342);
+}
+#get_ans_btn{
+    width: 30%;
+    min-height:40px;
+}
+#get_ans_text{
+    width: 90%;
+    color:  rgb(177, 104, 53);
+    text-align: center;
+    margin-top: 20px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-weight: 700;
+    display: none;
+}
+#answer {
+    color: rgb(177, 104, 53);
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    display: none;
+}
+
+/* animation transition code */
+
+@keyframes slide_left {
+    0%{
+        transform: translateX(120%);
+        opacity: 60%;
+    }
+    100%{
+        transform: translateX(0%);
+        opacity: 100%; 
+    }
+}
+@keyframes slide_up {
+    0%{
+    transform: translateY(300%);
+    opacity: 60%;
+    }
+    100%{
+        transform: translateY(0%);
+        opacity: 100%; 
+    }
+}
+
+.pop-in{
+    animation-name: pop-in;
+    animation-duration: 0.35s;
+    animation-fill-mode: both;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+@keyframes pop-in {
+    0%{
+        transform: scale(0.6);
+        opacity: 0.6;
+    }
+    50%{
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    70%{
+        transform: scale(0.9);
+        opacity: 0.9;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+.pop-out{
+    animation-name: pop-out;
+    animation-duration: 0.3s;
+    animation-fill-mode: both;
+    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+@keyframes pop-out {
+    0%{
+        transform: scale(1);
+        opacity: 1;
+    }
+    50%{
+        transform: scale(0.9);
+        opacity: 0.9;
+    }
+    70%{
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100%{
+        transform: scale(0.5);
+        opacity: 0.5;
+    }
+}
