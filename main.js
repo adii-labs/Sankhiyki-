@@ -1,4 +1,7 @@
 // solver page scripting start
+let back = document.getElementById('back');
+let relode_btns = document.querySelectorAll('.relode');
+let reload_btn = document.getElementById('relode_1');
 let show_no_input = document.getElementById('show_no_input');
 let sub = document.getElementById('sub');
 let add = document.getElementById('add');
@@ -11,6 +14,16 @@ let antral_values_Array = [];
 let fi_Element_Array = [];
 let fi_values_Array = [];
 let input_count = 0;
+
+back.addEventListener('click', ()=>{
+    location.replace("index.html");
+})
+
+relode_btns.forEach( btn => {
+    btn.addEventListener('click', ()=>{
+        location.reload();
+    })
+});
 
 sub.onclick = () => {
     if (input_count > 2) {
@@ -70,9 +83,8 @@ window.onload = () => {
         add_input();
     }
 }
-add.onclick = () => {
-    add_input();
-}
+add.onclick = () => add_input();
+
 
 
 function get_values() {
@@ -89,4 +101,4 @@ function get_values() {
 
 btn.addEventListener('click', function() {
     get_values();
-})
+});

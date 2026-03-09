@@ -8,6 +8,8 @@
 </head>
 <body>
     <div class="contener">
+        <button class="top_btn" id="back" type="button">◀</button>
+        <button class="top_btn relode" id="relode" type="button">↻</button>
         <div class="main_heading">माध्य</div>
         <div class="section">
             <div class="input_count_box">
@@ -24,8 +26,41 @@
                 <div class="input_box" id="right_input"></div>
             </div>
         </div>
-        <button id="get_ans_btn" class="get_ans_btn btn"> Solve question</button>
-        <div id="get_ans_text">aditya</div>
+        <button id="get_ans_btn" class="get_ans_btn btn"> Solve</button>
+
+        <div id="text_ans_main">
+            <div id="chart">
+                <div class="sarni_box_1">
+                    <div class="sankhya_sarni">संख्या</div>
+                    <div class="mini_sarni">fi</div>
+                    <div class="mini_sarni">fixi</div>
+                </div>
+            </div>
+            <div class="extra_write value_div">
+                <div style="width: 35%;"></div>
+                <div id="fi_v" style="width: 19%;"></div>
+                <div id="fixi_v" style="width: 30%;"> </div>
+            </div>
+            <div class="extra_write" style="height: 55px;">
+                <div><span style="font-weight: 1000;">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp∵</span> माध्य &nbsp = &nbsp&nbsp</div>
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                    <div >∑fixi</div>
+                    <div style=" margin-top: -7px;">————</div>
+                    <div style=" margin-top: -7px;">∑fi</div>
+                </div>
+            </div>
+            <div class="extra_write" >
+                <div><span style="font-weight: 1000;">&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp∴</span> माध्य &nbsp = &nbsp&nbsp</div>
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                    <div id="fixi"></div>
+                    <div style=" margin-top: -9px;">————</div>
+                    <div id="fi" style=" margin-top: -7px;"></div>
+                </div>
+            </div>
+            <div style="padding-left: 52px;" class="extra_write ans"></div>
+            <div id="get_ans_text"></div>
+        </div>
+        <button class="btn relode" id="relode_1"  type="button">↻ refresh</button>
     </div>
     <script src="main.js"></script>
     <script src="simple_madhya.js"></script>
